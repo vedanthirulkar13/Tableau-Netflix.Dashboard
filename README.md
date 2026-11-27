@@ -23,7 +23,7 @@ This project focuses on analyzing Netflix movies and TV shows using Tableau to u
 
 ## Dashboard Preview
 
-![Netflix Dashboard](Netflix_Dashboard.png)
+Netflix Dashboard.png
 
 ## Project File
 - Netflix_Dashboard.twbx – Tableau packaged workbook.
